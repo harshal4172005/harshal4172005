@@ -1,6 +1,6 @@
 {
-  "commits": 542,
-  "contributions": 1135,
+  "commits": 548,
+  "contributions": 1141,
   "issues": 0,
   "languages": [
     {
@@ -61,44 +61,44 @@
   ],
   "private_contributions": 585,
   "prs": 1,
-  "public_contributions": 550,
+  "public_contributions": 556,
   "public_repos": 13,
   "recent_commits": [
     {
-      "committedDate": "2026-11-09T18:27:50Z",
+      "committedDate": "2026-12-02T16:24:26Z",
       "messageHeadline": "Update content.json via admin panel",
-      "oid": "4a8a69aa16a50743255532f9abb9bc74e9808c1e",
+      "oid": "124729b05befda3204e6bbbb1d04eb25febb7a2d",
       "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/4a8a69aa16a50743255532f9abb9bc74e9808c1e"
+      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/124729b05befda3204e6bbbb1d04eb25febb7a2d"
     },
     {
-      "committedDate": "2026-11-09T18:27:42Z",
+      "committedDate": "2026-12-02T16:24:19Z",
+      "messageHeadline": "Upload profile photo via admin panel",
+      "oid": "cc7458706d77fe82c9258ca51d92e92907b77ef4",
+      "repo": "harshal-parekh-potfolio",
+      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/cc7458706d77fe82c9258ca51d92e92907b77ef4"
+    },
+    {
+      "committedDate": "2026-12-02T16:23:41Z",
+      "messageHeadline": "Update content.json via admin panel",
+      "oid": "6d58ddac3cea731021be6ccb898a9116ac4dec8f",
+      "repo": "harshal-parekh-potfolio",
+      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/6d58ddac3cea731021be6ccb898a9116ac4dec8f"
+    },
+    {
+      "committedDate": "2026-12-02T16:23:35Z",
       "messageHeadline": "Upload resume.pdf via admin panel",
-      "oid": "a5f0d364a0755d318227ae012ab3e9e508a36bac",
+      "oid": "51aa4018a43c48ee09921600f109efafa77f2307",
       "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/a5f0d364a0755d318227ae012ab3e9e508a36bac"
-    },
-    {
-      "committedDate": "2026-11-08T07:17:33Z",
-      "messageHeadline": "Update content.json via admin panel",
-      "oid": "de61f9e000073d6c3830fcae1b0e106baf97073d",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/de61f9e000073d6c3830fcae1b0e106baf97073d"
-    },
-    {
-      "committedDate": "2026-11-08T07:17:25Z",
-      "messageHeadline": "Update content.json via admin panel",
-      "oid": "ba34c677458112bb1852c2e8e2885378aaade2db",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/ba34c677458112bb1852c2e8e2885378aaade2db"
+      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/51aa4018a43c48ee09921600f109efafa77f2307"
     }
   ],
   "stars": 1,
   "streaks": {
-    "active_days": 92,
-    "as_of": "2026-12-02",
+    "active_days": 93,
+    "as_of": "2026-12-03",
     "calendar_timezone": "UTC",
-    "current": 0,
+    "current": 1,
     "longest": 15,
     "today": 0
   },
@@ -1782,8 +1782,12 @@
           "date": "2026-12-01"
         },
         {
-          "contributionCount": 0,
+          "contributionCount": 6,
           "date": "2026-12-02"
+        },
+        {
+          "contributionCount": 0,
+          "date": "2026-12-03"
         }
       ]
     }
