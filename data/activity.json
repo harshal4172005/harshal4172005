@@ -96,45 +96,13 @@
   "stars": 1,
   "streaks": {
     "active_days": 93,
-    "as_of": "2026-12-05",
+    "as_of": "2026-12-06",
     "calendar_timezone": "UTC",
     "current": 0,
     "longest": 15,
     "today": 0
   },
   "weeks": [
-    {
-      "contributionDays": [
-        {
-          "contributionCount": 0,
-          "date": "2025-11-30"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-01"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-02"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-03"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-04"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-05"
-        },
-        {
-          "contributionCount": 0,
-          "date": "2025-12-06"
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1796,6 +1764,14 @@
         {
           "contributionCount": 0,
           "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "contributionCount": 0,
+          "date": "2026-12-06"
         }
       ]
     }
