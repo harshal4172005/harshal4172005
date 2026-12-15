@@ -1,35 +1,45 @@
 {
-  "commits": 548,
-  "contributions": 1141,
+  "commits": 553,
+  "contributions": 1147,
   "issues": 0,
   "languages": [
+    {
+      "bytes": 3112364,
+      "color": "#f1e05a",
+      "name": "JavaScript"
+    },
     {
       "bytes": 2332827,
       "color": "#7355dd",
       "name": "C#"
     },
     {
-      "bytes": 1749692,
-      "color": "#f1e05a",
-      "name": "JavaScript"
+      "bytes": 1233581,
+      "color": "#3178c6",
+      "name": "TypeScript"
     },
     {
-      "bytes": 307453,
+      "bytes": 477060,
       "color": "#3572A5",
       "name": "Python"
     },
     {
-      "bytes": 144817,
-      "color": "#e34c26",
-      "name": "HTML"
-    },
-    {
-      "bytes": 106809,
+      "bytes": 292799,
       "color": "#663399",
       "name": "CSS"
     },
     {
-      "bytes": 7429,
+      "bytes": 154964,
+      "color": "#e34c26",
+      "name": "HTML"
+    },
+    {
+      "bytes": 31855,
+      "color": "#89e051",
+      "name": "Shell"
+    },
+    {
+      "bytes": 31554,
       "color": "#336790",
       "name": "PLpgSQL"
     },
@@ -52,55 +62,50 @@
       "bytes": 2126,
       "color": "#384d54",
       "name": "Dockerfile"
-    },
-    {
-      "bytes": 1778,
-      "color": "#89e051",
-      "name": "Shell"
     }
   ],
   "private_contributions": 585,
   "prs": 1,
-  "public_contributions": 556,
-  "public_repos": 13,
+  "public_contributions": 562,
+  "public_repos": 14,
   "recent_commits": [
     {
-      "committedDate": "2026-12-02T16:24:26Z",
-      "messageHeadline": "Update content.json via admin panel",
-      "oid": "124729b05befda3204e6bbbb1d04eb25febb7a2d",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/124729b05befda3204e6bbbb1d04eb25febb7a2d"
+      "committedDate": "2026-12-15T03:19:16Z",
+      "messageHeadline": "Build GenArch local-first 2D and 3D architecture workspace",
+      "oid": "dee01da503a631b8aff24ce157d04986de706617",
+      "repo": "Gen_Arch",
+      "url": "https://github.com/harshal4172005/Gen_Arch/commit/dee01da503a631b8aff24ce157d04986de706617"
     },
     {
-      "committedDate": "2026-12-02T16:24:19Z",
-      "messageHeadline": "Upload profile photo via admin panel",
-      "oid": "cc7458706d77fe82c9258ca51d92e92907b77ef4",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/cc7458706d77fe82c9258ca51d92e92907b77ef4"
+      "committedDate": "2026-12-14T17:44:05Z",
+      "messageHeadline": "Add localhost product preview without sign-in",
+      "oid": "515ca3095eb3ac0ea3b73ca37164f4216eebc539",
+      "repo": "Gen_Arch",
+      "url": "https://github.com/harshal4172005/Gen_Arch/commit/515ca3095eb3ac0ea3b73ca37164f4216eebc539"
     },
     {
-      "committedDate": "2026-12-02T16:23:41Z",
-      "messageHeadline": "Update content.json via admin panel",
-      "oid": "6d58ddac3cea731021be6ccb898a9116ac4dec8f",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/6d58ddac3cea731021be6ccb898a9116ac4dec8f"
+      "committedDate": "2026-12-14T17:39:32Z",
+      "messageHeadline": "Remove inherited authentication accounts and credential defaults",
+      "oid": "95baa7f93173d4f6938c0cdf413a792e8ecd1be9",
+      "repo": "Gen_Arch",
+      "url": "https://github.com/harshal4172005/Gen_Arch/commit/95baa7f93173d4f6938c0cdf413a792e8ecd1be9"
     },
     {
-      "committedDate": "2026-12-02T16:23:35Z",
-      "messageHeadline": "Upload resume.pdf via admin panel",
-      "oid": "51aa4018a43c48ee09921600f109efafa77f2307",
-      "repo": "harshal-parekh-potfolio",
-      "url": "https://github.com/harshal4172005/harshal-parekh-potfolio/commit/51aa4018a43c48ee09921600f109efafa77f2307"
+      "committedDate": "2026-12-14T16:53:27Z",
+      "messageHeadline": "Initialize GenArch interior design studio",
+      "oid": "89c92545328c07d1fab4b39fca8678df9171a63d",
+      "repo": "Gen_Arch",
+      "url": "https://github.com/harshal4172005/Gen_Arch/commit/89c92545328c07d1fab4b39fca8678df9171a63d"
     }
   ],
   "stars": 1,
   "streaks": {
-    "active_days": 93,
-    "as_of": "2026-12-14",
+    "active_days": 95,
+    "as_of": "2026-12-15",
     "calendar_timezone": "UTC",
-    "current": 0,
+    "current": 2,
     "longest": 15,
-    "today": 0
+    "today": 1
   },
   "weeks": [
     {
@@ -1774,8 +1779,12 @@
           "date": "2026-12-13"
         },
         {
-          "contributionCount": 0,
+          "contributionCount": 5,
           "date": "2026-12-14"
+        },
+        {
+          "contributionCount": 1,
+          "date": "2026-12-15"
         }
       ]
     }
