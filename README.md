@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/hero-total-contributions.svg?v=c505f349e6d4" width="100%" alt="Harshal Parekh — animated diffusion-to-detection identity. AI engineering, vision and multimodal RAG." />
+<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/hero-total-contributions.svg?v=b346744f5d27" width="100%" alt="Harshal Parekh — animated diffusion-to-detection identity. AI engineering, vision and multimodal RAG." />
 
 <p align="center">
 <a href="mailto:harshalparekh17@gmail.com"><img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/contact-email.svg?v=1" width="24%" alt="Email Harshal Parekh" /></a>
@@ -63,16 +63,16 @@ The animations illustrate system behavior. They are not live camera feeds, model
 
 <img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/sec-05.svg?v=claude2" width="100%" alt="05 Live signal — automatically generated GitHub activity" />
 
-<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=581bf94aecc8" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
+<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=d71dcbe977cd" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
 
 <details>
 <summary>Open the latest commits / how this updates</summary>
 
 <!-- ACTIVITY:START -->
-- [f801f81](https://github.com/harshal4172005/Gen_Arch/commit/f801f8156d50b6545b310c22b0d69f5d2953444b) · `Gen_Arch` · 2026-12-15
-- [9e037e8](https://github.com/harshal4172005/Gen_Arch/commit/9e037e8efe5f206e3bda6126978df4256b6e7ff8) · `Gen_Arch` · 2026-12-15
-- [39406ff](https://github.com/harshal4172005/Gen_Arch/commit/39406ff72c60af0899e11a4642dc2e670ff25603) · `Gen_Arch` · 2026-12-15
-- [dee01da](https://github.com/harshal4172005/Gen_Arch/commit/dee01da503a631b8aff24ce157d04986de706617) · `Gen_Arch` · 2026-12-15
+- [e742586](https://github.com/harshal4172005/Gen_Arch/commit/e742586343ee02cbbb4ca9584d78fa48fb9754ad) · `Gen_Arch` · 2026-12-16
+- [c4b85ed](https://github.com/harshal4172005/Gen_Arch/commit/c4b85edcca1e8bb94cb943141c3a1df0670f3c87) · `Gen_Arch` · 2026-12-16
+- [09e593d](https://github.com/harshal4172005/Gen_Arch/commit/09e593de810d2f7ba6c08c802f014a1527a53bd3) · `Gen_Arch` · 2026-12-16
+- [1e94a62](https://github.com/harshal4172005/Gen_Arch/commit/1e94a6229df73227d33e1bad517d163aa2ed657a) · `Gen_Arch` · 2026-12-16
 <!-- ACTIVITY:END -->
 
 The landscape is built from the past year's contribution calendar. Each ridge represents a week; its height follows actual daily contribution counts. Counts include public and shared private activity; private repository details are never published.
