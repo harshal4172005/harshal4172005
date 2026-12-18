@@ -101,11 +101,11 @@
   "stars": 1,
   "streaks": {
     "active_days": 97,
-    "as_of": "2026-12-17",
+    "as_of": "2026-12-18",
     "calendar_timezone": "UTC",
     "current": 4,
     "longest": 15,
-    "today": 1
+    "today": 0
   },
   "weeks": [
     {
@@ -1793,6 +1793,10 @@
         {
           "contributionCount": 1,
           "date": "2026-12-17"
+        },
+        {
+          "contributionCount": 0,
+          "date": "2026-12-18"
         }
       ]
     }
