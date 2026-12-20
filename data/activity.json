@@ -1,17 +1,12 @@
 {
-  "commits": 564,
+  "commits": 133,
   "contributions": 1158,
   "issues": 0,
   "languages": [
     {
-      "bytes": 3188398,
+      "bytes": 1640120,
       "color": "#f1e05a",
       "name": "JavaScript"
-    },
-    {
-      "bytes": 2332827,
-      "color": "#7355dd",
-      "name": "C#"
     },
     {
       "bytes": 1368122,
@@ -24,50 +19,35 @@
       "name": "Python"
     },
     {
-      "bytes": 383161,
+      "bytes": 369346,
       "color": "#663399",
       "name": "CSS"
     },
     {
-      "bytes": 155984,
+      "bytes": 155349,
       "color": "#e34c26",
       "name": "HTML"
     },
     {
-      "bytes": 37037,
+      "bytes": 36190,
       "color": "#89e051",
       "name": "Shell"
     },
     {
-      "bytes": 31554,
+      "bytes": 24125,
       "color": "#336790",
       "name": "PLpgSQL"
     },
     {
-      "bytes": 6305,
-      "color": "#C1F12E",
-      "name": "Batchfile"
-    },
-    {
-      "bytes": 5693,
-      "color": "#012456",
-      "name": "PowerShell"
-    },
-    {
-      "bytes": 3960,
-      "color": "#a78bfa",
-      "name": "NSIS"
-    },
-    {
-      "bytes": 2126,
+      "bytes": 250,
       "color": "#384d54",
       "name": "Dockerfile"
     }
   ],
-  "private_contributions": 585,
-  "prs": 1,
-  "public_contributions": 573,
-  "public_repos": 14,
+  "private_contributions": 1018,
+  "prs": 0,
+  "public_contributions": 140,
+  "public_repos": 13,
   "recent_commits": [
     {
       "committedDate": "2026-12-18T17:51:12Z",
@@ -98,7 +78,7 @@
       "url": "https://github.com/harshal4172005/Gen_Arch/commit/09e593de810d2f7ba6c08c802f014a1527a53bd3"
     }
   ],
-  "stars": 1,
+  "stars": 0,
   "streaks": {
     "active_days": 98,
     "as_of": "2026-12-20",
