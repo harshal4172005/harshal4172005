@@ -63,16 +63,16 @@ The animations illustrate system behavior. They are not live camera feeds, model
 
 <img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/sec-05.svg?v=claude2" width="100%" alt="05 Live signal — automatically generated GitHub activity" />
 
-<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=3d745de502b7" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
+<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=d4f89437d4d4" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
 
 <details>
 <summary>Open the latest commits / how this updates</summary>
 
 <!-- ACTIVITY:START -->
-- [b63c686](https://github.com/harshal4172005/Gen_Arch/commit/b63c6861a9d69242581163b3b30df0931c72b05c) · `Gen_Arch` · 2026-12-18
-- [e742586](https://github.com/harshal4172005/Gen_Arch/commit/e742586343ee02cbbb4ca9584d78fa48fb9754ad) · `Gen_Arch` · 2026-12-16
-- [c4b85ed](https://github.com/harshal4172005/Gen_Arch/commit/c4b85edcca1e8bb94cb943141c3a1df0670f3c87) · `Gen_Arch` · 2026-12-16
-- [09e593d](https://github.com/harshal4172005/Gen_Arch/commit/09e593de810d2f7ba6c08c802f014a1527a53bd3) · `Gen_Arch` · 2026-12-16
+- [004fe26](https://github.com/harshal4172005/Quotation_CRM/commit/004fe2667ff78618da50dc2d681b367584a401d8) · `Quotation_CRM` · 2026-12-24
+- [6b193ff](https://github.com/harshal4172005/Quotation_CRM/commit/6b193ffe8ab54f5594e1d7982465f1e622ebf3a2) · `Quotation_CRM` · 2026-12-24
+- [eecb58f](https://github.com/harshal4172005/Quotation_CRM/commit/eecb58fc8664e2d384b0feab500f530e35a155ec) · `Quotation_CRM` · 2026-12-24
+- [767667f](https://github.com/harshal4172005/Quotation_CRM/commit/767667f7f32d28e6b005ac721b2ab0d10f0de70f) · `Quotation_CRM` · 2026-12-24
 <!-- ACTIVITY:END -->
 
 The landscape is built from the past year's contribution calendar. Each ridge represents a week; its height follows actual daily contribution counts. Counts include public and shared private activity; private repository details are never published.

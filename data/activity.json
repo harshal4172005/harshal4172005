@@ -1,10 +1,10 @@
 {
-  "commits": 133,
+  "commits": 166,
   "contributions": 1192,
   "issues": 0,
   "languages": [
     {
-      "bytes": 1640120,
+      "bytes": 1881745,
       "color": "#f1e05a",
       "name": "JavaScript"
     },
@@ -14,22 +14,22 @@
       "name": "TypeScript"
     },
     {
-      "bytes": 478270,
+      "bytes": 481922,
       "color": "#3572A5",
       "name": "Python"
     },
     {
-      "bytes": 369346,
+      "bytes": 402238,
       "color": "#663399",
       "name": "CSS"
     },
     {
-      "bytes": 155349,
+      "bytes": 155882,
       "color": "#e34c26",
       "name": "HTML"
     },
     {
-      "bytes": 36190,
+      "bytes": 41457,
       "color": "#89e051",
       "name": "Shell"
     },
@@ -44,41 +44,41 @@
       "name": "Dockerfile"
     }
   ],
-  "private_contributions": 1052,
+  "private_contributions": 1018,
   "prs": 0,
-  "public_contributions": 140,
-  "public_repos": 13,
+  "public_contributions": 174,
+  "public_repos": 14,
   "recent_commits": [
     {
-      "committedDate": "2026-12-18T17:51:12Z",
-      "messageHeadline": "Animate the folded GenArch mark during startup and add an overhead mo…",
-      "oid": "b63c6861a9d69242581163b3b30df0931c72b05c",
-      "repo": "Gen_Arch",
-      "url": "https://github.com/harshal4172005/Gen_Arch/commit/b63c6861a9d69242581163b3b30df0931c72b05c"
+      "committedDate": "2026-12-24T18:58:03Z",
+      "messageHeadline": "Keep PDF footers on their own page and fit short quotes on one sheet",
+      "oid": "004fe2667ff78618da50dc2d681b367584a401d8",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/004fe2667ff78618da50dc2d681b367584a401d8"
     },
     {
-      "committedDate": "2026-12-16T21:18:58Z",
-      "messageHeadline": "Build approved customer journey with guided capture and local projects",
-      "oid": "e742586343ee02cbbb4ca9584d78fa48fb9754ad",
-      "repo": "Gen_Arch",
-      "url": "https://github.com/harshal4172005/Gen_Arch/commit/e742586343ee02cbbb4ca9584d78fa48fb9754ad"
+      "committedDate": "2026-12-24T18:58:03Z",
+      "messageHeadline": "Remove duplicate draft creation, link existing copies to authorized s…",
+      "oid": "6b193ffe8ab54f5594e1d7982465f1e622ebf3a2",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/6b193ffe8ab54f5594e1d7982465f1e622ebf3a2"
     },
     {
-      "committedDate": "2026-12-16T17:24:42Z",
-      "messageHeadline": "Refresh the GenArch customer studio across phone tablet and desktop",
-      "oid": "c4b85edcca1e8bb94cb943141c3a1df0670f3c87",
-      "repo": "Gen_Arch",
-      "url": "https://github.com/harshal4172005/Gen_Arch/commit/c4b85edcca1e8bb94cb943141c3a1df0670f3c87"
+      "committedDate": "2026-12-24T18:54:04Z",
+      "messageHeadline": "Format lead spreadsheets with readable columns, frozen panes, filters…",
+      "oid": "eecb58fc8664e2d384b0feab500f530e35a155ec",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/eecb58fc8664e2d384b0feab500f530e35a155ec"
     },
     {
-      "committedDate": "2026-12-16T17:08:56Z",
-      "messageHeadline": "Close stale-cache lab access and revoke locked development sessions",
-      "oid": "09e593de810d2f7ba6c08c802f014a1527a53bd3",
-      "repo": "Gen_Arch",
-      "url": "https://github.com/harshal4172005/Gen_Arch/commit/09e593de810d2f7ba6c08c802f014a1527a53bd3"
+      "committedDate": "2026-12-24T18:54:03Z",
+      "messageHeadline": "Simplify the admin header, support admin status controls and ground f…",
+      "oid": "767667f7f32d28e6b005ac721b2ab0d10f0de70f",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/767667f7f32d28e6b005ac721b2ab0d10f0de70f"
     }
   ],
-  "stars": 0,
+  "stars": 1,
   "streaks": {
     "active_days": 102,
     "as_of": "2026-12-25",
