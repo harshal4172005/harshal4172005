@@ -1,10 +1,10 @@
 {
-  "commits": 198,
-  "contributions": 1224,
+  "commits": 199,
+  "contributions": 1225,
   "issues": 0,
   "languages": [
     {
-      "bytes": 1896699,
+      "bytes": 1923429,
       "color": "#f1e05a",
       "name": "JavaScript"
     },
@@ -46,9 +46,16 @@
   ],
   "private_contributions": 1018,
   "prs": 0,
-  "public_contributions": 206,
+  "public_contributions": 207,
   "public_repos": 14,
   "recent_commits": [
+    {
+      "committedDate": "2026-12-26T18:02:56Z",
+      "messageHeadline": "Keep quotation discovery and revisions in Nemotron",
+      "oid": "69d06e7a17cece59269713d43cd196f6528cb44f",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/69d06e7a17cece59269713d43cd196f6528cb44f"
+    },
     {
       "committedDate": "2026-12-26T17:01:17Z",
       "messageHeadline": "Handle list responses and allow more time for drafting a full proposal",
@@ -69,13 +76,6 @@
       "oid": "b6f4464629f9f21b44e151c22eddefd26d3e5294",
       "repo": "Quotation_CRM",
       "url": "https://github.com/harshal4172005/Quotation_CRM/commit/b6f4464629f9f21b44e151c22eddefd26d3e5294"
-    },
-    {
-      "committedDate": "2026-12-24T18:58:03Z",
-      "messageHeadline": "Remove duplicate draft creation, link existing copies to authorized s…",
-      "oid": "7aa2ac1fe9cad7b33b187d5160ff1a6724781789",
-      "repo": "Quotation_CRM",
-      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/7aa2ac1fe9cad7b33b187d5160ff1a6724781789"
     }
   ],
   "stars": 1,
@@ -85,7 +85,7 @@
     "calendar_timezone": "UTC",
     "current": 5,
     "longest": 15,
-    "today": 2
+    "today": 3
   },
   "weeks": [
     {
@@ -1779,7 +1779,7 @@
           "date": "2026-12-25"
         },
         {
-          "contributionCount": 2,
+          "contributionCount": 3,
           "date": "2026-12-26"
         }
       ]
