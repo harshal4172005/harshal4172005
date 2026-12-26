@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/hero-total-contributions.svg?v=59ba4065ee81" width="100%" alt="Harshal Parekh — animated diffusion-to-detection identity. AI engineering, vision and multimodal RAG." />
+<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/hero-total-contributions.svg?v=695ea72b1b58" width="100%" alt="Harshal Parekh — animated diffusion-to-detection identity. AI engineering, vision and multimodal RAG." />
 
 <p align="center">
 <a href="mailto:harshalparekh17@gmail.com"><img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/contact-email.svg?v=1" width="24%" alt="Email Harshal Parekh" /></a>
@@ -63,16 +63,16 @@ The animations illustrate system behavior. They are not live camera feeds, model
 
 <img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/sec-05.svg?v=claude2" width="100%" alt="05 Live signal — automatically generated GitHub activity" />
 
-<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=f69b42891198" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
+<img src="https://raw.githubusercontent.com/harshal4172005/harshal4172005/main/assets/activity-totals.svg?v=20bb73f34d01" width="100%" alt="Verified GitHub API activity: contribution topography, daily contribution count, current and longest streaks, active days, recent authored commits, public repositories, stars and measured language bytes. Includes shared private contributions as anonymous counts." />
 
 <details>
 <summary>Open the latest commits / how this updates</summary>
 
 <!-- ACTIVITY:START -->
-- [004fe26](https://github.com/harshal4172005/Quotation_CRM/commit/004fe2667ff78618da50dc2d681b367584a401d8) · `Quotation_CRM` · 2026-12-24
-- [6b193ff](https://github.com/harshal4172005/Quotation_CRM/commit/6b193ffe8ab54f5594e1d7982465f1e622ebf3a2) · `Quotation_CRM` · 2026-12-24
-- [eecb58f](https://github.com/harshal4172005/Quotation_CRM/commit/eecb58fc8664e2d384b0feab500f530e35a155ec) · `Quotation_CRM` · 2026-12-24
-- [767667f](https://github.com/harshal4172005/Quotation_CRM/commit/767667f7f32d28e6b005ac721b2ab0d10f0de70f) · `Quotation_CRM` · 2026-12-24
+- [acd2bb1](https://github.com/harshal4172005/Quotation_CRM/commit/acd2bb1ffe35bad0a07b90a1dfe3720740e0d9ef) · `Quotation_CRM` · 2026-12-26
+- [9160c12](https://github.com/harshal4172005/Quotation_CRM/commit/9160c122636db3f4de1159c4d34e753ae57f63fe) · `Quotation_CRM` · 2026-12-26
+- [b6f4464](https://github.com/harshal4172005/Quotation_CRM/commit/b6f4464629f9f21b44e151c22eddefd26d3e5294) · `Quotation_CRM` · 2026-12-24
+- [7aa2ac1](https://github.com/harshal4172005/Quotation_CRM/commit/7aa2ac1fe9cad7b33b187d5160ff1a6724781789) · `Quotation_CRM` · 2026-12-24
 <!-- ACTIVITY:END -->
 
 The landscape is built from the past year's contribution calendar. Each ridge represents a week; its height follows actual daily contribution counts. Counts include public and shared private activity; private repository details are never published.

@@ -1,10 +1,10 @@
 {
-  "commits": 166,
-  "contributions": 1192,
+  "commits": 198,
+  "contributions": 1224,
   "issues": 0,
   "languages": [
     {
-      "bytes": 1881745,
+      "bytes": 1896699,
       "color": "#f1e05a",
       "name": "JavaScript"
     },
@@ -14,7 +14,7 @@
       "name": "TypeScript"
     },
     {
-      "bytes": 481922,
+      "bytes": 478270,
       "color": "#3572A5",
       "name": "Python"
     },
@@ -29,7 +29,7 @@
       "name": "HTML"
     },
     {
-      "bytes": 41457,
+      "bytes": 36190,
       "color": "#89e051",
       "name": "Shell"
     },
@@ -46,46 +46,46 @@
   ],
   "private_contributions": 1018,
   "prs": 0,
-  "public_contributions": 174,
+  "public_contributions": 206,
   "public_repos": 14,
   "recent_commits": [
     {
+      "committedDate": "2026-12-26T17:01:17Z",
+      "messageHeadline": "Handle list responses and allow more time for drafting a full proposal",
+      "oid": "acd2bb1ffe35bad0a07b90a1dfe3720740e0d9ef",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/acd2bb1ffe35bad0a07b90a1dfe3720740e0d9ef"
+    },
+    {
+      "committedDate": "2026-12-26T17:00:21Z",
+      "messageHeadline": "Build editable proposals with staged payments, reviewed AI drafting a…",
+      "oid": "9160c122636db3f4de1159c4d34e753ae57f63fe",
+      "repo": "Quotation_CRM",
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/9160c122636db3f4de1159c4d34e753ae57f63fe"
+    },
+    {
       "committedDate": "2026-12-24T18:58:03Z",
       "messageHeadline": "Keep PDF footers on their own page and fit short quotes on one sheet",
-      "oid": "004fe2667ff78618da50dc2d681b367584a401d8",
+      "oid": "b6f4464629f9f21b44e151c22eddefd26d3e5294",
       "repo": "Quotation_CRM",
-      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/004fe2667ff78618da50dc2d681b367584a401d8"
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/b6f4464629f9f21b44e151c22eddefd26d3e5294"
     },
     {
       "committedDate": "2026-12-24T18:58:03Z",
       "messageHeadline": "Remove duplicate draft creation, link existing copies to authorized s…",
-      "oid": "6b193ffe8ab54f5594e1d7982465f1e622ebf3a2",
+      "oid": "7aa2ac1fe9cad7b33b187d5160ff1a6724781789",
       "repo": "Quotation_CRM",
-      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/6b193ffe8ab54f5594e1d7982465f1e622ebf3a2"
-    },
-    {
-      "committedDate": "2026-12-24T18:54:04Z",
-      "messageHeadline": "Format lead spreadsheets with readable columns, frozen panes, filters…",
-      "oid": "eecb58fc8664e2d384b0feab500f530e35a155ec",
-      "repo": "Quotation_CRM",
-      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/eecb58fc8664e2d384b0feab500f530e35a155ec"
-    },
-    {
-      "committedDate": "2026-12-24T18:54:03Z",
-      "messageHeadline": "Simplify the admin header, support admin status controls and ground f…",
-      "oid": "767667f7f32d28e6b005ac721b2ab0d10f0de70f",
-      "repo": "Quotation_CRM",
-      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/767667f7f32d28e6b005ac721b2ab0d10f0de70f"
+      "url": "https://github.com/harshal4172005/Quotation_CRM/commit/7aa2ac1fe9cad7b33b187d5160ff1a6724781789"
     }
   ],
   "stars": 1,
   "streaks": {
-    "active_days": 102,
+    "active_days": 103,
     "as_of": "2026-12-26",
     "calendar_timezone": "UTC",
-    "current": 4,
+    "current": 5,
     "longest": 15,
-    "today": 0
+    "today": 2
   },
   "weeks": [
     {
@@ -1763,23 +1763,23 @@
           "date": "2026-12-21"
         },
         {
-          "contributionCount": 7,
+          "contributionCount": 13,
           "date": "2026-12-22"
         },
         {
-          "contributionCount": 10,
+          "contributionCount": 17,
           "date": "2026-12-23"
         },
         {
-          "contributionCount": 9,
+          "contributionCount": 18,
           "date": "2026-12-24"
         },
         {
-          "contributionCount": 8,
+          "contributionCount": 16,
           "date": "2026-12-25"
         },
         {
-          "contributionCount": 0,
+          "contributionCount": 2,
           "date": "2026-12-26"
         }
       ]
