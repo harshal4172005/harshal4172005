@@ -81,9 +81,9 @@
   "stars": 1,
   "streaks": {
     "active_days": 106,
-    "as_of": "2027-01-01",
+    "as_of": "2027-01-02",
     "calendar_timezone": "UTC",
-    "current": 3,
+    "current": 0,
     "longest": 15,
     "today": 0
   },
@@ -1777,6 +1777,10 @@
         {
           "contributionCount": 0,
           "date": "2027-01-01"
+        },
+        {
+          "contributionCount": 0,
+          "date": "2027-01-02"
         }
       ]
     }
